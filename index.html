@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Viedermina SPF50+ - واقي شمسي غير مرئي</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#fff8f0;color:#333}
+nav{position:sticky;top:0;background:#fff;padding:12px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.1);z-index:1000}
+nav a{text-decoration:none;color:#333;margin:0 8px;font-weight:bold}
+nav a.home{color:#ff7a18;font-size:18px}
+header{background:linear-gradient(135deg,#ff7a18,#ffb347);color:#fff;text-align:center;padding:30px 15px}
+h1{margin:0;font-size:26px}
+.container{max-width:800px;margin:auto;padding:20px}
+img.product{width:100%;border-radius:15px;box-shadow:0 4px 15px rgba(0,0,0,.15)}
+.price{font-size:32px;color:#ff7a18;font-weight:bold;text-align:center}
+.old{text-decoration:line-through;color:#999;font-size:20px}
+.btn{display:block;text-align:center;background:#25d366;color:#fff;padding:16px;border-radius:10px;text-decoration:none;font-size:20px;font-weight:bold;margin:15px 0}
+.btn.fb{background:#1877f2}
+.box{background:#fff;border-radius:12px;padding:18px;margin:15px 0;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+ul{line-height:1.9}
+form{background:#fff;padding:18px;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+input,select{width:100%;padding:12px;margin:8px 0;border:1px solid #ddd;border-radius:8px;box-sizing:border-box}
+button{width:100%;background:#ff7a18;color:#fff;border:none;padding:15px;border-radius:8px;font-size:18px;cursor:pointer}
+footer{text-align:center;padding:20px;color:#777}
+</style>
+</head>
+<body id="top">
+
+<nav>
+<a class="home" href="#top">🏠 الرئيسية</a>
+<a href="#product">المنتج</a>
+<a href="#features">المميزات</a>
+<a href="#order">اطلب الآن</a>
+</nav>
+
+<header>
+<h1>☀️ حماية عالية من الشمس، بلمسة غير مرئية</h1>
+<p>الواقي الشمسي Viedermina SPF50+ PA++++</p>
+</header>
+
+<div class="container">
+<img class="product" id="product" src="product.jpg" alt="Viedermina SPF50+">
+
+<p class="price"><span class="old">199 درهم</span> 149 درهم</p>
+<p style="text-align:center">🚚 التوصيل لجميع المدن | 💵 الدفع عند الاستلام</p>
+
+<a class="btn" href="https://wa.me/212618962870?text=سلام، بغيت نطلب Viedermina SPF50+">🟢 اطلب الآن عبر واتساب</a>
+<a class="btn fb" href="https://www.facebook.com/share/1DbnbEdf3b/">تابعنا على فيسبوك</a>
+
+<div class="box" id="features">
+<h2>الفوائد والمميزات</h2>
+<ul>
+<li>☀️ حماية عالية SPF50+ PA++++ ضد UVA و UVB</li>
+<li>👤 لمسة غير مرئية: ملمس خفيف لا يترك طبقة بيضاء</li>
+<li>💧 ترطيب مكثف يغذي البشرة طوال اليوم</li>
+<li>💦 مقاوم للماء</li>
+</ul>
+</div>
+
+<div class="box">
+<h2>المكونات الفعالة</h2>
+<ul>
+<li>💧 حمض الهيالورونيك: ترطيب عميق وتأثير ممتلئ</li>
+<li>🌿 فيتامين B5: يهدئ ويرمم ويقوي حاجز البشرة</li>
+</ul>
+<p>مناسب للبشرة العادية إلى الجافة - 50ml</p>
+</div>
+
+<form id="order" onsubmit="sendOrder(event)">
+<h2>📝 اطلب الآن</h2>
+<input id="name" placeholder="الاسم الكامل" required>
+<input id="phone" placeholder="رقم الهاتف" required>
+<input id="city" placeholder="المدينة" required>
+<select id="qty">
+<option value="1">قطعة واحدة - 149 درهم</option>
+<option value="2">قطعتين - 269 درهم</option>
+<option value="3">3 قطع - 379 درهم</option>
+</select>
+<button type="submit">تأكيد الطلب عبر واتساب</button>
+</form>
+</div>
+
+<footer>
+<p>Viedermina © 2026 - جميع الحقوق محفوظة</p>
+</footer>
+
+<script>
+function sendOrder(e){
+e.preventDefault();
+let name=document.getElementById('name').value;
+let phone=document.getElementById('phone').value;
+let city=document.getElementById('city').value;
+let qty=document.getElementById('qty').value;
+let msg=`طلب جديد:%0Aالاسم: ${name}%0Aالهاتف: ${phone}%0Aالمدينة: ${city}%0Aالكمية: ${qty} قطعة Viedermina SPF50+`;
+window.open(`https://wa.me/212618962870?text=${msg}`,'_blank');
+}
+</script>
+</body>
+</html>
